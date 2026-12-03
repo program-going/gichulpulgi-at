@@ -43,11 +43,11 @@ TAT(세무실무) · FAT(회계실무) 실기 기출문제와 응시 종목 프�
 
 실제 시험에서는 수험용데이터 설치파일을 직접 다운로드해 실행하고, 감독관 확인번호를 입력해 로그인해야 합니다.
 
-수험용데이터 설치파일 실행과 로그인 방법도 따로 연습하세요.
+수험용데이터 설치파일 실행과 로그인 방법은 따로 연습해 둡니다.
 
 ## 문의
 
-사용 중 궁금한 점이나 오류는 [Issues](https://github.com/program-going/gichulpulgi-at/issues) 에 글로 남겨 주세요.
+사용 중 궁금한 점이나 오류는 [Issues](https://github.com/program-going/gichulpulgi-at/issues) 에 글로 남깁니다.
 
 글을 남기려면 GitHub 로그인이 필요합니다.
 
